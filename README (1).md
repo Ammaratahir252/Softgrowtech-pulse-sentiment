@@ -1,6 +1,5 @@
 # Pulse — Sentiment Analysis Tool
 
-> SoftGrowTech AI Internship — Project 2
 
 A web-based sentiment analysis tool powered by transformer models. Paste any tweet, review, or message and get instant sentiment classification, confidence scores, and a full emotion breakdown.
 
@@ -152,12 +151,6 @@ Package arrived on time, nothing special.
 
 ---
 
-## Screenshots
-
-> Add screenshots here after deployment.
-
----
-
 ## Requirements
 
 - Python 3.8+
@@ -175,4 +168,3 @@ MIT License — free to use, modify, and distribute.
 ## Author
 
 Built as part of the **SoftGrowTech AI Internship Program**  
-Project 2 of the internship series.
